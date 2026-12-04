@@ -3,7 +3,7 @@ layout: about
 title: about
 permalink: /
 nav: false
-subtitle: Mathematical Institute, University of Oxford
+subtitle: Optimization Research Group · Mathematical Institute, University of Oxford
 noindex: true
 
 profile:
@@ -25,35 +25,36 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-**Optopus** is the Optimization Group at the University of Oxford, hosted across the Numerical Analysis and
-ML&DS Groups, by [Coralia Cartis](https://www.maths.ox.ac.uk/people/coralia.cartis). It brings together around 25 PhD
-students, postdoctoral researchers and faculty members.
-We meet weekly during the eight-week Oxford term for research talks and discussion on mathematical optimization,
-typically attracting 15–20 attendees. Sessions feature work in progress, new methods and open problems, with questions
-and contributions encouraged throughout.
+**Optopus** is the Optimization Research Group at the Mathematical Institute, University of Oxford, led by
+[Coralia Cartis](https://www.maths.ox.ac.uk/people/coralia.cartis). Hosted across the
+[Numerical Analysis](https://www.maths.ox.ac.uk/groups/numerical-analysis) and Machine Learning & Data Science groups,
+we develop and analyse algorithms for continuous optimization, with an emphasis on rigorous complexity guarantees and
+methods that scale to modern applications in data science and machine learning.
 
-**Research Interests**: Nonconvex Optimization, Global Optimization, Stochastic Optimization, and Tensor Optimization.
+<div class="profile-clear"></div>
+
+## Research
+
+Our work spans the theory, design and implementation of optimization methods, including:
+
+- **Nonconvex optimization:** worst-case complexity of first- and higher-order methods, regularization and
+  trust-region frameworks.
+- **Global optimization:** dimensionality reduction, random subspace and sampling-based methods.
+- **Stochastic and derivative-free optimization:** methods for noisy, expensive or black-box objectives.
+- **Tensor and high-order methods:** exploiting higher derivatives and tensor structure in algorithm design.
+- **Optimization for machine learning:** training dynamics, scalable second-order methods and theory for deep learning.
+
+Meet the team on the [People](/people/) page.
+
+## Seminars and Reading Group
+
+The wider Optopus community brings together around 25 PhD students, postdoctoral researchers and faculty members.
+We meet weekly during the eight-week Oxford term for research talks and discussion on mathematical optimization.
+See the [Seminars](/reading-group/) page for the schedule, or join the mailing list to hear about upcoming talks.
 
 <p>
   <a class="mailing-list-button" href="mailto:optimisation-reading-group-subscribe@maths.ox.ac.uk?subject=Subscribe">Subscribe to Mailing List</a>
 </p>
-
-<div class="profile-clear"></div>
-
-**Presentation Formats:** The Optimization Group encapsulates many different formats of presentations:
-
-- _Research Presentations and Discussion:_ Main format. The timeframe of the presentation is
-  1h, including questions. The goal is however to generate a discussion with the audience, so typically a prepared
-  30-minute presentation is more than enough. The research presented need not be the presenter's own research.
-- _Short Research Presentations:_ Once a term, the students of the group give a short (~10 minutes) presentation
-  about work published since the last such session.
-
-**Organisers:**
-
-- _2026-2027:_
-  [Daniel Cortild](https://daniel.cortild.com) and
-  [Casey Garner](https://www.maths.ox.ac.uk/people/casey.garner).
-- _2025-2026:_ [Karl Welzel](https://karl.welzel.one/).
 
 <style>
   .post .profile {
