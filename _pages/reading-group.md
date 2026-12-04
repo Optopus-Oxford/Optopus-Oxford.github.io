@@ -1,10 +1,29 @@
 ---
 layout: page
-title: Schedule
+title: Seminars
 permalink: /reading-group/
 nav: true
-nav_order: 1
+nav_order: 2
+description: Weekly research talks and reading group of the Optopus optimization group.
 ---
+
+The Optopus seminar and reading group meets weekly during the eight-week Oxford term for research talks and discussion
+on mathematical optimization, typically attracting 15–20 attendees. Sessions feature work in progress, new methods and
+open problems, with questions and contributions encouraged throughout.
+
+**Formats:**
+
+- _Research Presentations and Discussion:_ The main format. Sessions last 1h, including questions; the goal is to
+  generate discussion, so a prepared 30-minute presentation is typically more than enough. The research presented need
+  not be the presenter's own.
+- _Short Research Presentations:_ Once a term, the students of the group give short (~10 minute) presentations about
+  work published since the last such session.
+
+**Organisers:** _2026–2027:_ [Daniel Cortild](https://daniel.cortild.com) and
+[Casey Garner](https://www.maths.ox.ac.uk/people/casey.garner) · _2025–2026:_ [Karl Welzel](https://karl.welzel.one/)
+
+Looking for something to present? See our list of [suggested papers](/suggested-papers/).
+
 
 {% assign schedule_terms = site.data.reading_group_schedule | schedule_terms_by_start_date %}
 {% assign calendar_url = '/calendars/optopus.ics' | relative_url %}

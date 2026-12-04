@@ -1,0 +1,58 @@
+# Members of the Optopus group, rendered on /people/.
+# Each entry: name, role (short line under the name), image (in assets/img/people/, optional),
+# and any of: scholar, website, mi (Mathematical Institute profile).
+
+- group: Professors
+  members:
+    - name: Coralia Cartis
+      role: Professor of Numerical Optimization
+      image: cartis.png
+      scholar: https://scholar.google.com/citations?user=L5nraqYAAAAJ
+      website: https://people.maths.ox.ac.uk/cartis/
+      mi: https://www.maths.ox.ac.uk/people/coralia.cartis
+
+- group: Postdoctoral Researchers
+  members:
+    - name: Casey Garner
+      role: NSF Postdoctoral Fellow
+      image: garner.jpg
+      scholar: https://scholar.google.com/citations?user=FkTj8HIAAAAJ
+      website: https://sites.google.com/umn.edu/casey-garner/home
+      mi: https://www.maths.ox.ac.uk/people/casey.garner
+    - name: Yuyang (Amber) Huang
+      role: Postdoctoral Researcher
+      image: huang.png
+      scholar: https://scholar.google.com/citations?user=qHJzbDoAAAAJ
+      website: https://sites.google.com/view/yuyanghuang
+      mi: https://www.maths.ox.ac.uk/people/yuyang.huang
+    - name: Kate (Wenqi) Zhu
+      role: Postdoctoral Researcher
+      image: zhu.jpg
+      scholar: https://scholar.google.com/citations?user=65zdUfgAAAAJ
+      website: https://katewenqizhu.github.io/
+      mi: https://www.maths.ox.ac.uk/people/wenqi.zhu
+
+- group: DPhil Students
+  members:
+    - name: Daniel Cortild
+      role: DPhil Student
+      image: cortild.jpg
+      scholar: https://scholar.google.com/citations?user=eKYnuOwAAAAJ
+      website: https://daniel.cortild.com
+      mi: https://www.maths.ox.ac.uk/people/daniel.cortild
+    - name: Joseph Webb
+      role: DPhil Student
+      scholar: https://scholar.google.com/citations?user=ldlTzbYAAAAJ
+    - name: Tobias Bretschneider
+      role: DPhil Student
+      image: bretschneider.png
+      website: https://users.ox.ac.uk/~ball5903/
+      mi: https://www.maths.ox.ac.uk/people/tobias.bretschneider
+    - name: Jung Eun Huh
+      role: DPhil Student
+      image: huh.jpg
+      scholar: https://scholar.google.com/citations?user=xqklOlgAAAAJ
+      mi: https://www.maths.ox.ac.uk/people/jung.huh
+    - name: Edward Tansley
+      role: DPhil Student
+      mi: https://www.maths.ox.ac.uk/people/edward.tansley
