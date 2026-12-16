@@ -7,7 +7,6 @@ events:
     form: Reading Group
     room: Maths
     speaker: Yang Liu
-    speaker_affiliation:
     title: A Regularized Newton Method for Nonconvex Optimization with Global and Local Complexity Guarantees
     link_url: https://arxiv.org/abs/2502.04799
     refs:
@@ -19,7 +18,6 @@ events:
     form: Reading Group
     room: Maths
     speaker: Edward Tansley
-    speaker_affiliation:
     title: "HAWQ: Hessian AWare Quantization of Neural Networks with Mixed-Precision"
     link_url: https://arxiv.org/abs/1905.03696
     refs:
@@ -33,7 +31,6 @@ events:
     form: Reading Group
     room: Maths
     speaker: Daniel Cortild
-    speaker_affiliation:
     title: "New Tight Bounds for SGD without Variance Assumption: A Computer-Aided Lyapunov Analysis"
     link_url: https://arxiv.org/abs/2505.17965
     refs:
@@ -45,7 +42,6 @@ events:
     form: Reading Group
     room: Maths
     speaker: Joseph Webb
-    speaker_affiliation:
     title: Second-Order Optimisation for Physics-Informed Neural Networks
   - date: "2025-11-18"
     time: "11:00"
@@ -53,7 +49,6 @@ events:
     form: Reading Group
     room: Maths
     speaker: Jung Huh
-    speaker_affiliation:
     title: Preconditioning via Randomized Range Deflation (RandRAND)
     link_url: https://arxiv.org/abs/2509.19747
     refs:
@@ -65,7 +60,6 @@ events:
     form: Reading Group
     room: Maths
     speaker: Casey Garner
-    speaker_affiliation:
     title: Overview of eigenvalue programming
     link_url: https://doi.org/10.1007/s10589-024-00591-7
     refs:
@@ -77,5 +71,4 @@ events:
     form: Reading Group
     room: Maths
     speaker: Panos Parpas
-    speaker_affiliation:
     title: Overview of multilevel optimization

@@ -24,7 +24,6 @@ open problems, with questions and contributions encouraged throughout.
 
 Looking for something to present? See our list of [suggested papers](/suggested-papers/).
 
-
 {% assign schedule_terms = site.data.reading_group_schedule | schedule_terms_by_start_date %}
 {% assign calendar_url = '/calendars/optopus.ics' | relative_url %}
 
@@ -37,7 +36,7 @@ Looking for something to present? See our list of [suggested papers](/suggested-
         {% assign term_schedule = term[1] %}
         {% assign term_identifier = term_name | append: ' ' | append: term_schedule.name | upcase %}
         {% assign show_week_numbers = true %}
-        {% if term_identifier contains 'LV' %}
+        {% if term_schedule.show_week_numbers == false or term_identifier contains 'LV' %}
           {% assign show_week_numbers = false %}
         {% endif %}
         <option
@@ -111,7 +110,7 @@ Looking for something to present? See our list of [suggested papers](/suggested-
         {% assign term_schedule = schedule_term[1] %}
         {% assign term_identifier = term_name | append: ' ' | append: term_schedule.name | upcase %}
         {% assign show_week_numbers = true %}
-        {% if term_identifier contains 'LV' %}
+        {% if term_schedule.show_week_numbers == false or term_identifier contains 'LV' %}
           {% assign show_week_numbers = false %}
         {% endif %}
         {% for event in term_schedule.events %}
