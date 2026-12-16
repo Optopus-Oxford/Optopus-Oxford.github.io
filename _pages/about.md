@@ -44,8 +44,6 @@ Our work spans the theory, design and implementation of optimization methods, in
 - **Tensor and high-order methods:** exploiting higher derivatives and tensor structure in algorithm design.
 - **Optimization for machine learning:** training dynamics, scalable second-order methods and theory for deep learning.
 
-Meet the team on the [People](/people/) page.
-
 ## Seminars and Reading Group
 
 The wider Optopus community brings together around 25 PhD students, postdoctoral researchers and faculty members.
