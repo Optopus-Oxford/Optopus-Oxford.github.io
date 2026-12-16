@@ -2,9 +2,10 @@
 layout: page
 title: People
 permalink: /people/
-nav: true
+nav: false
 nav_order: 1
 description: Members of the Optopus optimization research group at the Mathematical Institute, University of Oxford.
+published: false
 ---
 
 {% for section in site.data.people %}
