@@ -14,8 +14,8 @@ events:
     kind: reading-group
     form: Reading Group
     room: Maths, S2.37
-    canceled: true
     title: Reading Group
+    canceled: true
     note: Replaced by Amir Ali Ahmadi's talk on Monday.
   - date: "2026-05-05"
     time: "11:00"
@@ -23,7 +23,6 @@ events:
     form: Reading Group
     room: Maths, S2.37
     speaker: Gabriel Pereira
-    speaker_affiliation:
     title: Krylov Subspace Acceleration for First-Order Splitting Methods in Convex Quadratic Programming
     link_url: https://doi.org/10.48550/arXiv.2511.06323
     refs:
@@ -34,15 +33,14 @@ events:
     kind: reading-group
     form: Reading Group
     room: Maths, S1.37
-    canceled: true
     title: Reading Group
+    canceled: true
   - date: "2026-05-19"
     time: "11:00"
     kind: reading-group
     form: Reading Group
     room: Maths, N3.12
     speaker: Raphael Hauser
-    speaker_affiliation:
     title: Distributionally robust optimization for recommendation selection
     link_url: https://doi.org/10.48550/arXiv.2603.22090
     refs:
@@ -61,8 +59,8 @@ events:
     kind: reading-group
     form: Reading Group
     room: Maths, S2.37
-    canceled: true
     title: Reading Group
+    canceled: true
   - date: "2026-05-26"
     time: "14:00"
     kind: seminar
@@ -84,8 +82,8 @@ events:
     kind: reading-group
     form: Reading Group
     room: Maths, S2.37
-    canceled: true
     title: Reading Group
+    canceled: true
     note: Canceled due to SIAM OP26.
   - date: "2026-06-09"
     time: "11:00"
@@ -125,7 +123,6 @@ events:
     form: Reading Group
     room: Maths, N3.12
     speaker: Boris Shustin
-    speaker_affiliation:
     title: Riemannian optimization with a preconditioning scheme on the generalized Stiefel manifold
     link_url: https://www.sciencedirect.com/science/article/pii/S0377042722005519
     refs:

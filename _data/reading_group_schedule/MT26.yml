@@ -14,7 +14,7 @@ events:
     kind: seminar
     form: NA Seminar
     room: RAL, Harwell Campus
-    speaker:  Ruth Misener
+    speaker: Ruth Misener
     speaker_affiliation: Imperial College London
     title: "Optimizing over graphs: Challenges, Formulations, and Applications"
     abstract: "Applications involving optimization over graphs include molecular design, graph neural network verification, neural architecture search, etc. This talk discusses formulating graph spaces using mixed-integer optimization and incorporating application-specific constraints. We discuss computational challenges with these mixed-integer optimization formulations and zoom in on the practical implications for these applications. We mention what has been done (by both ourselves and others) and what other research still needs to be done. Co-authors: Shiqiang Zhang, Yilin Xie, Christopher Hojny, Juan Campos, Jixiang Qing, Christian Feldmann, David Walz, Frederik Sandfort, Miriam Mathea, Calvin Tsay"
@@ -25,45 +25,24 @@ events:
     room: Maths, L3
     speaker: Thomas Strohmer
     speaker_affiliation: UC Davis, USA
-    title: "Can AI Truly Forget? A Mathematical Framework for Machine Unlearning"
-    abstract: >-
-      As AI models are trained on ever-expanding datasets, the ability to remove the influence of
-      specific data from trained models has become essential for privacy protection and regulatory
-      compliance. Unlearning addresses this challenge by selectively removing parametric knowledge
-      from the trained models without retraining from scratch, which is critical for
-      resource-intensive models such as Large Language Models (LLMs). However, existing unlearning
-      methods often severely degrade model performance by removing more information than necessary
-      when attempting to "forget" specific data. We introduce a mathematical framework based on
-      information-theoretic regularization that can accommodate different types of machine
-      unlearning, such as feature unlearning and data point unlearning. Our theoretical analysis
-      reveals intriguing connections between machine unlearning, information theory, optimal
-      transport, and extremal sigma algebras. For LLMs, we propose Forgetting-MarI, an unlearning
-      framework that provably removes only the additional (marginal) information contributed by the
-      data to be unlearned, while preserving the information supported by the data to be retained.
-      Extensive experiments confirm that our approach outperforms current state-of-the-art
-      unlearning methods, delivering reliable forgetting and better preserved general model
-      performance across diverse benchmarks. This advancement represents an important step toward
-      making AI systems more controllable and compliant with privacy and copyright regulations
-      without compromising their effectiveness. We will also discuss applications in machine
-      learning driven scientific discovery.
+    title: Can AI Truly Forget? A Mathematical Framework for Machine Unlearning
+    abstract: As AI models are trained on ever-expanding datasets, the ability to remove the influence of specific data from trained models has become essential for privacy protection and regulatory compliance. Unlearning addresses this challenge by selectively removing parametric knowledge from the trained models without retraining from scratch, which is critical for resource-intensive models such as Large Language Models (LLMs). However, existing unlearning methods often severely degrade model performance by removing more information than necessary when attempting to "forget" specific data. We introduce a mathematical framework based on information-theoretic regularization that can accommodate different types of machine unlearning, such as feature unlearning and data point unlearning. Our theoretical analysis reveals intriguing connections between machine unlearning, information theory, optimal transport, and extremal sigma algebras. For LLMs, we propose Forgetting-MarI, an unlearning framework that provably removes only the additional (marginal) information contributed by the data to be unlearned, while preserving the information supported by the data to be retained. Extensive experiments confirm that our approach outperforms current state-of-the-art unlearning methods, delivering reliable forgetting and better preserved general model performance across diverse benchmarks. This advancement represents an important step toward making AI systems more controllable and compliant with privacy and copyright regulations without compromising their effectiveness. We will also discuss applications in machine learning driven scientific discovery.
   - date: "2026-10-19"
     time: "14:00"
     kind: seminar
     form: ML&DS Seminar
     room: Maths, L3
-    speaker:  Ian Osband
+    speaker: Ian Osband
     speaker_affiliation: Google DeepMind, London
-    title: "The Price of Learning"
-    abstract: "Policy gradient sits at the heart of modern RL, including LLM post-training. Yet on image classification, where the gradient of accuracy is exact, it loses to cross-entropy, even on accuracy. Our explanation is that learning is a sequential resource allocation problem. Data, compute and capacity are scarce, and each update sets where the next one starts. Policy gradient ignores this and spends greedily. This talk presents simple methods that price learning, and shows how they improve robustness, compute efficiency and accuracy."
+    title: The Price of Learning
+    abstract: Policy gradient sits at the heart of modern RL, including LLM post-training. Yet on image classification, where the gradient of accuracy is exact, it loses to cross-entropy, even on accuracy. Our explanation is that learning is a sequential resource allocation problem. Data, compute and capacity are scarce, and each update sets where the next one starts. Policy gradient ignores this and spends greedily. This talk presents simple methods that price learning, and shows how they improve robustness, compute efficiency and accuracy.
   - date: "2026-10-20"
-    canceled: true
     time: "11:00"
     kind: reading-group
     form: Reading Group
     room: Maths, S2.37
-    speaker:
-    speaker_affiliation:
     title: Canceled
+    canceled: true
     note: Postponed to Week 9
   - date: "2026-10-27"
     time: "11:00"
@@ -81,12 +60,7 @@ events:
     speaker: Elizaveta Rebrova
     speaker_affiliation: University of Oxford
     title: How accurately should we solve the subproblems? Randomized inner solvers within optimization methods
-    abstract: >
-      Many optimization methods reduce a hard problem to a sequence of simpler subproblems, such as a Newton system or a proximal step. In large-scale settings these subproblems are themselves can be solved by iterative, often randomized, methods. Then, how accurately should each subproblem be solved? Solving it to high precision can dominate the overall cost, while solving it too loosely can slow down the outer method or make its output less reliable. I will discuss how the answer depends on what the outer method needs to deliver, and how the structure of the inner solver can be used to control the price of inexactness.
-      
-      Specifically, I will first discuss online Newton methods with accelerated sketch-and-project as the inner solver. Here inexactness costs statistical efficiency, which momentum acceleration helps recover at no extra cost per step. I will then discuss ongoing work on inexact proximal point methods, including ADMM and other splitting schemes. There, a relative error criterion yields bounds on the total inner work and guidance on how inexact the inner solves can be.
-      
-      This is based on the joint work with Michal Derezinski, Sen Na, Xinchen Du, Bartolomeo Stellato and Pranav Reddy.
+    abstract: "Many optimization methods reduce a hard problem to a sequence of simpler subproblems, such as a Newton system or a proximal step. In large-scale settings these subproblems are themselves can be solved by iterative, often randomized, methods. Then, how accurately should each subproblem be solved? Solving it to high precision can dominate the overall cost, while solving it too loosely can slow down the outer method or make its output less reliable. I will discuss how the answer depends on what the outer method needs to deliver, and how the structure of the inner solver can be used to control the price of inexactness.\nSpecifically, I will first discuss online Newton methods with accelerated sketch-and-project as the inner solver. Here inexactness costs statistical efficiency, which momentum acceleration helps recover at no extra cost per step. I will then discuss ongoing work on inexact proximal point methods, including ADMM and other splitting schemes. There, a relative error criterion yields bounds on the total inner work and guidance on how inexact the inner solves can be.\nThis is based on the joint work with Michal Derezinski, Sen Na, Xinchen Du, Bartolomeo Stellato and Pranav Reddy."
   - date: "2026-11-05"
     time: "14:00"
     kind: seminar
@@ -122,7 +96,6 @@ events:
     form: Reading Group
     room: Maths, S2.37
     speaker: All PhD Students
-    speaker_affiliation:
     title: Short Research Overviews from PhD Students of the Group
   - date: "2026-12-01"
     time: "11:00"
@@ -132,8 +105,7 @@ events:
     speaker: Michal Derezinski
     speaker_affiliation: University of Michigan
     title: Perfect Parallelization in Mini-Batch SGD with Classical Momentum Acceleration
-    abstract: >
-      Accelerating stochastic gradient methods with classical momentum schemes, such as Polyak's heavy ball, has proven highly successful in training large-scale machine learning models, particularly when combined with the hardware acceleration of large mini-batch computations. Yet, the effect of classical momentum on stochastic mini-batch optimization has been poorly understood theoretically, with prior works requiring strong noise assumptions and extremely large mini-batches. In this work, we develop a general theory of stochastic momentum acceleration for optimizing over quadratics in the interpolation regime, a popular abstraction for studying deep learning dynamics which also includes classical methods such as randomized Kaczmarz and coordinate descent. Our framework encompasses both heavy ball and Nesterov-style momentum, allows for arbitrary mini-batch sizes, and makes minimal assumptions on the stochastic noise. In particular, we show that acceleration from classical momentum is directly proportional to the gradient mini-batch size (up to a natural saturation point), thereby enabling perfect parallelization of mini-batch computations. Our theory also provides a simple choice for the momentum parameter, which is shown to be effective empirically.
+    abstract: Accelerating stochastic gradient methods with classical momentum schemes, such as Polyak's heavy ball, has proven highly successful in training large-scale machine learning models, particularly when combined with the hardware acceleration of large mini-batch computations. Yet, the effect of classical momentum on stochastic mini-batch optimization has been poorly understood theoretically, with prior works requiring strong noise assumptions and extremely large mini-batches. In this work, we develop a general theory of stochastic momentum acceleration for optimizing over quadratics in the interpolation regime, a popular abstraction for studying deep learning dynamics which also includes classical methods such as randomized Kaczmarz and coordinate descent. Our framework encompasses both heavy ball and Nesterov-style momentum, allows for arbitrary mini-batch sizes, and makes minimal assumptions on the stochastic noise. In particular, we show that acceleration from classical momentum is directly proportional to the gradient mini-batch size (up to a natural saturation point), thereby enabling perfect parallelization of mini-batch computations. Our theory also provides a simple choice for the momentum parameter, which is shown to be effective empirically.
     refs:
       - label: (Garg and Derezinski, 2026)
         url: https://arxiv.org/abs/2605.18609
